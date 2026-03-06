@@ -1,0 +1,263 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kehn\\source\\repos\\Gcash\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Polangui Banking System.csproj|C:\\Users\\Kehn\\source\\repos\\Gcash\\gcash\\banksystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Polangui Banking System.csproj|solutionrelative:gcash\\banksystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Polangui Banking System.csproj|C:\\Users\\Kehn\\source\\repos\\Gcash\\gcash\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Polangui Banking System.csproj|solutionrelative:gcash\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Polangui Banking System.csproj|c:\\users\\kehn\\source\\repos\\gcash\\gcash\\premiumaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Polangui Banking System.csproj|solutionrelative:gcash\\premiumaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Polangui Banking System.csproj|C:\\Users\\Kehn\\source\\repos\\Gcash\\gcash\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Polangui Banking System.csproj|solutionrelative:gcash\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Polangui Banking System.csproj|C:\\Users\\Kehn\\source\\repos\\Gcash\\gcash\\transactiontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Polangui Banking System.csproj|solutionrelative:gcash\\transactiontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Polangui Banking System.csproj|C:\\Users\\Kehn\\source\\repos\\Gcash\\gcash\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Polangui Banking System.csproj|solutionrelative:gcash\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Polangui Banking System.csproj|C:\\Users\\Kehn\\source\\repos\\Gcash\\gcash\\savinaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Polangui Banking System.csproj|solutionrelative:gcash\\savinaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Gcash.csproj|C:\\Users\\Kehn\\source\\repos\\Gcash\\gcash\\transactiontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Gcash.csproj|solutionrelative:gcash\\transactiontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Gcash.csproj|C:\\Users\\Kehn\\source\\repos\\Gcash\\gcash\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Gcash.csproj|solutionrelative:gcash\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Gcash.csproj|C:\\Users\\Kehn\\source\\repos\\Gcash\\gcash\\savinaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Gcash.csproj|solutionrelative:gcash\\savinaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Gcash.csproj|C:\\Users\\Kehn\\source\\repos\\Gcash\\gcash\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Gcash.csproj|solutionrelative:gcash\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Gcash.csproj|C:\\Users\\Kehn\\source\\repos\\Gcash\\gcash\\premiumaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Gcash.csproj|solutionrelative:gcash\\premiumaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Gcash.csproj|C:\\Users\\Kehn\\source\\repos\\Gcash\\gcash\\banksystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Gcash.csproj|solutionrelative:gcash\\banksystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Gcash.csproj|C:\\Users\\Kehn\\source\\repos\\Gcash\\gcash\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Gcash.csproj|solutionrelative:gcash\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Gcash.csproj|C:\\Users\\Kehn\\source\\repos\\Gcash\\gcash\\.editorconfig||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{4158D5D6-7AC2-4138-8361-5D6B55452235}|Gcash\\Gcash.csproj|solutionrelative:gcash\\.editorconfig||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TransactionType.cs",
+              "DocumentMoniker": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\TransactionType.cs",
+              "RelativeDocumentMoniker": "Gcash\\TransactionType.cs",
+              "ToolTip": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\TransactionType.cs",
+              "RelativeToolTip": "Gcash\\TransactionType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T10:04:23.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\Transaction.cs",
+              "RelativeDocumentMoniker": "Gcash\\Transaction.cs",
+              "ToolTip": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\Transaction.cs",
+              "RelativeToolTip": "Gcash\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T10:04:22.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SavinAccount.cs",
+              "DocumentMoniker": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\SavinAccount.cs",
+              "RelativeDocumentMoniker": "Gcash\\SavinAccount.cs",
+              "ToolTip": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\SavinAccount.cs",
+              "RelativeToolTip": "Gcash\\SavinAccount.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T10:04:12.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\Program.cs",
+              "RelativeDocumentMoniker": "Gcash\\Program.cs",
+              "ToolTip": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\Program.cs",
+              "RelativeToolTip": "Gcash\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T08:47:09.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PremiumAccount.cs",
+              "DocumentMoniker": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\PremiumAccount.cs",
+              "RelativeDocumentMoniker": "Gcash\\PremiumAccount.cs",
+              "ToolTip": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\PremiumAccount.cs",
+              "RelativeToolTip": "Gcash\\PremiumAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T05:53:23.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BankSystem.cs",
+              "DocumentMoniker": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\BankSystem.cs",
+              "RelativeDocumentMoniker": "Gcash\\BankSystem.cs",
+              "ToolTip": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\BankSystem.cs",
+              "RelativeToolTip": "Gcash\\BankSystem.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAowHIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T05:53:23.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\BankAccount.cs",
+              "RelativeDocumentMoniker": "Gcash\\BankAccount.cs",
+              "ToolTip": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\BankAccount.cs",
+              "RelativeToolTip": "Gcash\\BankAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T05:53:23.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\Program.cs",
+              "RelativeDocumentMoniker": "Gcash\\Program.cs",
+              "ToolTip": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\Program.cs",
+              "RelativeToolTip": "Gcash\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T04:22:44.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BankSystem.cs",
+              "DocumentMoniker": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\BankSystem.cs",
+              "RelativeDocumentMoniker": "Gcash\\BankSystem.cs",
+              "ToolTip": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\BankSystem.cs",
+              "RelativeToolTip": "Gcash\\BankSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T11:10:21.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": ".editorconfig",
+              "DocumentMoniker": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\.editorconfig",
+              "RelativeDocumentMoniker": "Gcash\\.editorconfig",
+              "ToolTip": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\.editorconfig",
+              "RelativeToolTip": "Gcash\\.editorconfig",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-27T11:10:09.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PremiumAccount.cs",
+              "DocumentMoniker": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\PremiumAccount.cs",
+              "RelativeDocumentMoniker": "Gcash\\PremiumAccount.cs",
+              "ToolTip": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\PremiumAccount.cs",
+              "RelativeToolTip": "Gcash\\PremiumAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T11:09:17.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SavinAccount.cs",
+              "DocumentMoniker": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\SavinAccount.cs",
+              "RelativeDocumentMoniker": "Gcash\\SavinAccount.cs",
+              "ToolTip": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\SavinAccount.cs",
+              "RelativeToolTip": "Gcash\\SavinAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T11:08:17.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\BankAccount.cs",
+              "RelativeDocumentMoniker": "Gcash\\BankAccount.cs",
+              "ToolTip": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\BankAccount.cs",
+              "RelativeToolTip": "Gcash\\BankAccount.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAiwA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T11:07:36.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\Transaction.cs",
+              "RelativeDocumentMoniker": "Gcash\\Transaction.cs",
+              "ToolTip": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\Transaction.cs",
+              "RelativeToolTip": "Gcash\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T11:06:45.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TransactionType.cs",
+              "DocumentMoniker": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\TransactionType.cs",
+              "RelativeDocumentMoniker": "Gcash\\TransactionType.cs",
+              "ToolTip": "C:\\Users\\Kehn\\source\\repos\\Gcash\\Gcash\\TransactionType.cs",
+              "RelativeToolTip": "Gcash\\TransactionType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T11:04:14.031Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

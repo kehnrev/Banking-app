@@ -1,0 +1,7 @@
+C:\Users\Kehn\source\repos\Gcash\Gcash\bin\Debug\Gcash.exe.config
+C:\Users\Kehn\source\repos\Gcash\Gcash\bin\Debug\Gcash.exe
+C:\Users\Kehn\source\repos\Gcash\Gcash\bin\Debug\Gcash.pdb
+C:\Users\Kehn\source\repos\Gcash\Gcash\obj\Debug\Polangui Banking System.csproj.AssemblyReference.cache
+C:\Users\Kehn\source\repos\Gcash\Gcash\obj\Debug\Polangui Banking System.csproj.CoreCompileInputs.cache
+C:\Users\Kehn\source\repos\Gcash\Gcash\obj\Debug\Gcash.exe
+C:\Users\Kehn\source\repos\Gcash\Gcash\obj\Debug\Gcash.pdb
